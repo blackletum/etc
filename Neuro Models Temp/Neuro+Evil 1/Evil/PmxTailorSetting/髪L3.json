@@ -1,0 +1,30 @@
+{
+    "material_name": "000_Hair_06",
+    "abb_name": "髪L3",
+    "parent_bone_name": "頭",
+    "group": "4",
+    "direction": "下",
+    "primitive": "髪(ロング)",
+    "exist_physics_clear": "再利用",
+    "target_bones": [
+        [
+            "髪_24-01",
+            "髪_24-02",
+            "髪_24-03",
+            "髪_24-04",
+            "髪_24-05",
+            "髪_24-06",
+            "髪_24-07",
+            "髪_24-08",
+            "髪_24-09",
+            "髪_24-10",
+            "髪_24-11",
+            "髪_24-12",
+            "髪_24-13",
+            "髪_24-14"
+        ]
+    ],
+    "back_extend_material_names": [],
+    "rigidbody_root_thick": 0.2,
+    "rigidbody_end_thick": 0.5
+}
